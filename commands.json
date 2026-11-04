@@ -1,7 +1,7 @@
 {
   "channel": "Roxsilver_",
   "login": "roxsilver_",
-  "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/13a84786-aaa8-472d-9691-54446735d041-profile_image-300x300.png",
+  "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/f6aea325-4f63-47e6-84ae-e1ce033a26da-profile_image-300x300.png",
   "bot": "roxisbot_",
   "prefix": "!",
   "links": {
@@ -421,15 +421,6 @@
       "custom": false
     },
     {
-      "name": "awakenlife",
-      "aliases": [],
-      "permission": "everyone",
-      "category": "links",
-      "usage": null,
-      "description": "🎮 AwakenLife – unser GTA Roleplay Server: https://discord.com/invite/rvKqHdYX5j",
-      "custom": true
-    },
-    {
       "name": "cancelpoll",
       "aliases": [],
       "permission": "mod",
@@ -718,12 +709,24 @@
       "custom": false
     },
     {
+      "name": "server",
+      "aliases": [
+        "awaken",
+        "awakenlife"
+      ],
+      "permission": "everyone",
+      "category": "links",
+      "usage": null,
+      "description": "Alles zu AwakenLife, unserem GTA-Roleplay-Server auf FiveM: Discord-Link und wie lange es noch bis zum Start dauert.",
+      "custom": false
+    },
+    {
       "name": "setcat",
       "aliases": [],
       "permission": "mod",
       "category": "verwaltung",
       "usage": "!setcat !name info",
-      "description": "Ändert die Kategorie eines Commands: links, spass, mitmachen, spotify, zitate, begleiter, info oder mehr.",
+      "description": "Ändert die Kategorie eines Commands: links, spass, mitmachen, spotify, zitate, begleiter, rennen, duell, shop, info oder mehr.",
       "custom": false
     },
     {
