@@ -129,7 +129,7 @@
       "permission": "everyone",
       "category": "avatare",
       "usage": "!avatar pikachu",
-      "description": "Wechselt dein Pokémon. Es gelten die englischen Namen, zum Beispiel pikachu, charizard oder eevee.",
+      "description": "Wechselt dein Pokémon. Es gelten die englischen Namen, zum Beispiel pikachu, gengar oder eevee.",
       "custom": false
     },
     {
