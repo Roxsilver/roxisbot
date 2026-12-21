@@ -40,6 +40,11 @@
       "label": "Moderation",
       "intro": null
     },
+    "avatarmod": {
+      "emoji": "🐾",
+      "label": "Avatar-Events",
+      "intro": "Große Minispiele und Effekte für alle Pokémon im Stream. Reagiert ein Befehl bei dir nicht, muss Rox dich einmal mit `!mod add @name` in Stream Avatars freischalten."
+    },
     "links": {
       "emoji": "💬",
       "label": "Links",
@@ -65,25 +70,15 @@
       "label": "Zitate",
       "intro": null
     },
-    "begleiter": {
-      "emoji": "🥚",
-      "label": "Begleiter",
-      "intro": "Hol dir mit `!adopt` ein Ei und wärme es mit `!pet`, bis ein Feuer-, Wasser-, Erd- oder Luftgeist schlüpft. Solange du im Chat aktiv bist, läuft er im Stream herum und braucht Futter, Spiel und Schlaf."
+    "avatare": {
+      "emoji": "🐾",
+      "label": "Avatare",
+      "intro": "Sobald du im Chat schreibst, läuft ein Pokémon mit deinem Namen unten durch den Stream. Mit `!avatar pikachu` suchst du dir eins aus (englische Namen), mit `!random` würfelst du. Die Befehle sind auf Englisch, weil das Programm Stream Avatars sie so kennt."
     },
-    "rennen": {
-      "emoji": "🏁",
-      "label": "Begleiter-Rennen",
-      "intro": "Mods starten das Rennen. Du meldest deinen Begleiter mit `!rennen` an, danach tippt der ganze Chat mit `!tipp` auf den Sieger."
-    },
-    "duell": {
-      "emoji": "⚔️",
-      "label": "Begleiter-Duell",
-      "intro": "Fordere jemanden mit `!duell` heraus. Wird angenommen, setzt der Chat mit `!setzen` XP auf den Sieger, dann kämpfen die Begleiter im Stream."
-    },
-    "shop": {
-      "emoji": "🛒",
-      "label": "Begleiter-Shop",
-      "intro": "Gib freie XP für Hüte, die Sonnenbrille und Auren aus. Alles ist reine Optik, und dein Begleiter wird durch Einkäufe nicht kleiner."
+    "avatarspiele": {
+      "emoji": "🎰",
+      "label": "Avatar-Spiele",
+      "intro": "Wer im Chat dabei ist, sammelt automatisch Gold. Damit kannst du an den Automaten, zum Roulette, ins Duell und in den Avatar-Shop. Mit `!currency` siehst du deinen Stand."
     },
     "info": {
       "emoji": "ℹ️",
@@ -103,10 +98,8 @@
       "mitmachen",
       "spotify",
       "zitate",
-      "begleiter",
-      "rennen",
-      "duell",
-      "shop",
+      "avatare",
+      "avatarspiele",
       "info",
       "mehr"
     ],
@@ -117,277 +110,359 @@
       "giveaway",
       "zaehler",
       "moderation",
+      "avatarmod",
       "links",
       "spass",
       "mitmachen",
       "spotify",
       "zitate",
-      "begleiter",
-      "rennen",
-      "duell",
-      "shop",
+      "avatare",
+      "avatarspiele",
       "info",
       "mehr"
     ]
   },
   "commands": [
     {
-      "name": "adopt",
-      "aliases": [
-        "adoptieren"
-      ],
-      "permission": "everyone",
-      "category": "begleiter",
-      "usage": null,
-      "description": "Adoptiere ein Ei – daraus schlüpft ein zufälliger Feuer-, Wasser-, Erd- oder Luftgeist, der im Stream herumläuft.",
-      "custom": false
-    },
-    {
-      "name": "pet",
-      "aliases": [
-        "streicheln",
-        "kuscheln"
-      ],
-      "permission": "everyone",
-      "category": "begleiter",
-      "usage": null,
-      "description": "Streichelt deinen Begleiter oder wärmt dein Ei, damit es schneller schlüpft (jede Minute).",
-      "custom": false
-    },
-    {
-      "name": "feed",
-      "aliases": [
-        "füttern",
-        "fuettern"
-      ],
-      "permission": "everyone",
-      "category": "begleiter",
-      "usage": null,
-      "description": "Füttert deinen Begleiter (alle 5 Min.).",
-      "custom": false
-    },
-    {
-      "name": "play",
-      "aliases": [
-        "spielen"
-      ],
-      "permission": "everyone",
-      "category": "begleiter",
-      "usage": null,
-      "description": "Spielt mit deinem Begleiter – macht gute Laune, aber müde (alle 5 Min.).",
-      "custom": false
-    },
-    {
-      "name": "sleep",
-      "aliases": [
-        "schlafen"
-      ],
-      "permission": "everyone",
-      "category": "begleiter",
-      "usage": null,
-      "description": "Schickt deinen Begleiter für ein Nickerchen schlafen (alle 10 Min.).",
-      "custom": false
-    },
-    {
-      "name": "begleiter",
-      "aliases": [
-        "companion",
-        "haustier"
-      ],
-      "permission": "everyone",
-      "category": "begleiter",
-      "usage": "!begleiter [@name]",
-      "description": "Zeigt Hunger, Laune, Energie und Erfahrung deines Begleiters (oder den von jemand anderem).",
-      "custom": false
-    },
-    {
-      "name": "name",
-      "aliases": [
-        "taufen"
-      ],
-      "permission": "everyone",
-      "category": "begleiter",
-      "usage": "!name Flammi",
-      "description": "Gibt deinem Begleiter einen Namen (max. 16 Zeichen).",
-      "custom": false
-    },
-    {
-      "name": "freilassen",
-      "aliases": [
-        "release"
-      ],
-      "permission": "everyone",
-      "category": "begleiter",
-      "usage": "!freilassen ja",
-      "description": "Lässt deinen Begleiter frei – danach kannst du ein neues Ei adoptieren.",
-      "custom": false
-    },
-    {
-      "name": "rennen",
-      "aliases": [
-        "race"
-      ],
-      "permission": "everyone",
-      "category": "rennen",
-      "usage": null,
-      "description": "Meldet deinen Begleiter für das laufende Rennen an. Er bekommt eine Startnummer.",
-      "custom": false
-    },
-    {
-      "name": "tipp",
-      "aliases": [
-        "bet"
-      ],
-      "permission": "everyone",
-      "category": "rennen",
-      "usage": "!tipp 3",
-      "description": "Tippt beim Begleiter-Rennen auf eine Startnummer. Richtige Tipps geben deinem Begleiter Erfahrung.",
-      "custom": false
-    },
-    {
-      "name": "rennliste",
-      "aliases": [
-        "racetop"
-      ],
-      "permission": "everyone",
-      "category": "rennen",
-      "usage": null,
-      "description": "Zeigt die Begleiter mit den meisten Rennsiegen.",
-      "custom": false
-    },
-    {
-      "name": "rennenstart",
-      "aliases": [],
-      "permission": "mod",
-      "category": "rennen",
-      "usage": null,
-      "description": "Startet die Anmeldung für ein Begleiter-Rennen.",
-      "custom": false
-    },
-    {
-      "name": "rennenstop",
-      "aliases": [],
-      "permission": "mod",
-      "category": "rennen",
-      "usage": null,
-      "description": "Bricht das laufende Begleiter-Rennen ab.",
-      "custom": false
-    },
-    {
-      "name": "duell",
-      "aliases": [
-        "duel"
-      ],
-      "permission": "everyone",
-      "category": "duell",
-      "usage": "!duell @name",
-      "description": "Fordert jemanden zum Begleiter-Duell heraus. Ohne Namen darf jeder annehmen.",
-      "custom": false
-    },
-    {
-      "name": "annehmen",
-      "aliases": [
-        "accept"
-      ],
-      "permission": "everyone",
-      "category": "duell",
-      "usage": null,
-      "description": "Nimmt eine Herausforderung zum Duell an.",
-      "custom": false
-    },
-    {
-      "name": "ablehnen",
-      "aliases": [
-        "decline"
-      ],
-      "permission": "everyone",
-      "category": "duell",
-      "usage": null,
-      "description": "Lehnt eine Herausforderung ab oder zieht deine eigene zurück.",
-      "custom": false
-    },
-    {
-      "name": "setzen",
+      "name": "avatar",
       "aliases": [],
       "permission": "everyone",
-      "category": "duell",
-      "usage": "!setzen 1 50",
-      "description": "Setzt XP auf Kämpfer 1 oder 2. Die Gewinner teilen sich die Einsätze der Verlierer.",
+      "category": "avatare",
+      "usage": "!avatar pikachu",
+      "description": "Wechselt dein Pokémon. Es gelten die englischen Namen, zum Beispiel pikachu, charizard oder eevee.",
       "custom": false
     },
     {
-      "name": "duellliste",
-      "aliases": [
-        "dueltop"
-      ],
-      "permission": "everyone",
-      "category": "duell",
-      "usage": null,
-      "description": "Zeigt die Begleiter mit den meisten Duellsiegen.",
-      "custom": false
-    },
-    {
-      "name": "duellstop",
+      "name": "random",
       "aliases": [],
-      "permission": "mod",
-      "category": "duell",
+      "permission": "everyone",
+      "category": "avatare",
       "usage": null,
-      "description": "Bricht das laufende Duell ab. Gesetzte XP gehen zurück.",
+      "description": "Gibt dir ein zufälliges Pokémon mit zufälliger Farbe.",
+      "custom": false
+    },
+    {
+      "name": "color",
+      "aliases": [],
+      "permission": "everyone",
+      "category": "avatare",
+      "usage": "!color shiny",
+      "description": "Wechselt die Farbvariante deines Pokémon, zum Beispiel shiny.",
+      "custom": false
+    },
+    {
+      "name": "gear",
+      "aliases": [],
+      "permission": "everyone",
+      "category": "avatare",
+      "usage": null,
+      "description": "Zeigt, was dein Pokémon tragen kann, zum Beispiel die verschiedenen Pokébälle.",
+      "custom": false
+    },
+    {
+      "name": "show",
+      "aliases": [],
+      "permission": "everyone",
+      "category": "avatare",
+      "usage": "!show [@name]",
+      "description": "Zeigt, welches Pokémon, welche Farbe und welche Ausrüstung du (oder jemand anderes) gerade nutzt.",
+      "custom": false
+    },
+    {
+      "name": "hideavatar",
+      "aliases": [],
+      "permission": "everyone",
+      "category": "avatare",
+      "usage": null,
+      "description": "Versteckt dein Pokémon. Noch einmal schreiben, und es ist wieder da.",
+      "custom": false
+    },
+    {
+      "name": "jump",
+      "aliases": [],
+      "permission": "everyone",
+      "category": "avatare",
+      "usage": null,
+      "description": "Dein Pokémon springt. Damit fängst du auch die Sterne beim Sternefangen.",
+      "custom": false
+    },
+    {
+      "name": "dance",
+      "aliases": [],
+      "permission": "everyone",
+      "category": "avatare",
+      "usage": null,
+      "description": "Dein Pokémon tanzt.",
+      "custom": false
+    },
+    {
+      "name": "sit",
+      "aliases": [],
+      "permission": "everyone",
+      "category": "avatare",
+      "usage": null,
+      "description": "Dein Pokémon setzt sich hin.",
+      "custom": false
+    },
+    {
+      "name": "stand",
+      "aliases": [],
+      "permission": "everyone",
+      "category": "avatare",
+      "usage": null,
+      "description": "Dein Pokémon steht wieder auf.",
+      "custom": false
+    },
+    {
+      "name": "attack",
+      "aliases": [],
+      "permission": "everyone",
+      "category": "avatare",
+      "usage": "!attack @name",
+      "description": "Dein Pokémon greift das Pokémon von jemand anderem an.",
+      "custom": false
+    },
+    {
+      "name": "climb",
+      "aliases": [],
+      "permission": "everyone",
+      "category": "avatare",
+      "usage": "!climb @name",
+      "description": "Dein Pokémon klettert auf ein anderes. Mehrere hintereinander bauen einen Turm.",
+      "custom": false
+    },
+    {
+      "name": "sling",
+      "aliases": [],
+      "permission": "everyone",
+      "category": "avatare",
+      "usage": "!sling 100 90",
+      "description": "Schleudert dein Pokémon weg: erst die Kraft (bis 100), dann der Winkel (90 = senkrecht nach oben).",
+      "custom": false
+    },
+    {
+      "name": "bomb",
+      "aliases": [],
+      "permission": "everyone",
+      "category": "avatare",
+      "usage": "!bomb [@name]",
+      "description": "Legt eine Bombe auf dich oder jemand anderen. Kostet 10 Gold.",
+      "custom": false
+    },
+    {
+      "name": "fart",
+      "aliases": [],
+      "permission": "everyone",
+      "category": "avatare",
+      "usage": null,
+      "description": "Dein Pokémon lässt eine Wolke ab.",
+      "custom": false
+    },
+    {
+      "name": "currency",
+      "aliases": [],
+      "permission": "everyone",
+      "category": "avatarspiele",
+      "usage": null,
+      "description": "Zeigt, wie viel Gold du hast. Gold sammelst du automatisch, solange du im Chat dabei bist.",
+      "custom": false
+    },
+    {
+      "name": "currency give",
+      "aliases": [],
+      "permission": "everyone",
+      "category": "avatarspiele",
+      "usage": "!currency give @name 50",
+      "description": "Gibt jemandem etwas von deinem Gold ab.",
+      "custom": false
+    },
+    {
+      "name": "slots",
+      "aliases": [],
+      "permission": "everyone",
+      "category": "avatarspiele",
+      "usage": "!slots 50",
+      "description": "Dreht den einarmigen Banditen mit deinem Einsatz (5 bis 5000 Gold).",
+      "custom": false
+    },
+    {
+      "name": "bet",
+      "aliases": [],
+      "permission": "everyone",
+      "category": "avatarspiele",
+      "usage": "!bet 50 red",
+      "description": "Roulette: Setze auf red, black, odd, even, 1st12, 2nd12, 3rd12, green oder eine Zahl von 0 bis 36.",
+      "custom": false
+    },
+    {
+      "name": "duel",
+      "aliases": [],
+      "permission": "everyone",
+      "category": "avatarspiele",
+      "usage": "!duel @name 100",
+      "description": "Fordert jemanden zum Duell um Gold heraus. Die andere Person nimmt mit !accept an oder lehnt mit !decline ab.",
+      "custom": false
+    },
+    {
+      "name": "bossjoin",
+      "aliases": [],
+      "permission": "everyone",
+      "category": "avatarspiele",
+      "usage": null,
+      "description": "Macht beim laufenden Bosskampf mit. Wer gewinnt, teilt sich die Belohnung.",
       "custom": false
     },
     {
       "name": "shop",
-      "aliases": [
-        "laden"
-      ],
+      "aliases": [],
       "permission": "everyone",
-      "category": "shop",
+      "category": "avatarspiele",
       "usage": null,
-      "description": "Zeigt, was es im Begleiter-Shop gibt: Hüte, Sonnenbrille und Auren, reine Optik.",
+      "description": "Zeigt, was es im Avatar-Shop für Gold gibt. Gekauft wird mit !buy, zum Beispiel !buy avatar pikachu.",
       "custom": false
     },
     {
-      "name": "kaufen",
-      "aliases": [
-        "buy"
-      ],
+      "name": "leaderboard",
+      "aliases": [],
       "permission": "everyone",
-      "category": "shop",
-      "usage": "!kaufen zylinder",
-      "description": "Kauft etwas für XP und zieht es deinem Begleiter gleich an. Dein Begleiter wird dadurch nicht kleiner.",
-      "custom": false
-    },
-    {
-      "name": "tragen",
-      "aliases": [
-        "wear"
-      ],
-      "permission": "everyone",
-      "category": "shop",
-      "usage": "!tragen zylinder",
-      "description": "Zieht deinem Begleiter etwas aus deinem Besitz an.",
-      "custom": false
-    },
-    {
-      "name": "ablegen",
-      "aliases": [
-        "unwear"
-      ],
-      "permission": "everyone",
-      "category": "shop",
-      "usage": "!ablegen [zylinder]",
-      "description": "Zieht einen Gegenstand aus. Ohne Namen legt dein Begleiter alles ab.",
-      "custom": false
-    },
-    {
-      "name": "inventar",
-      "aliases": [
-        "inventory"
-      ],
-      "permission": "everyone",
-      "category": "shop",
+      "category": "avatarspiele",
       "usage": null,
-      "description": "Zeigt, was du besitzt, was dein Begleiter trägt und wie viele XP du frei hast.",
+      "description": "Zeigt die zehn Zuschauer mit dem meisten Gold.",
+      "custom": false
+    },
+    {
+      "name": "8ball",
+      "aliases": [],
+      "permission": "everyone",
+      "category": "avatarspiele",
+      "usage": "!8ball Frage",
+      "description": "Stell der magischen Kugel eine Ja-Nein-Frage.",
+      "custom": false
+    },
+    {
+      "name": "avatarcommands",
+      "aliases": [],
+      "permission": "everyone",
+      "category": "avatarspiele",
+      "usage": null,
+      "description": "Postet den Link zur vollständigen Befehlsliste von Stream Avatars.",
+      "custom": false
+    },
+    {
+      "name": "boss",
+      "aliases": [],
+      "permission": "mod",
+      "category": "avatarmod",
+      "usage": "!boss [easy|normal|hard]",
+      "description": "Startet einen Bosskampf. Zuschauer machen mit !bossjoin mit.",
+      "custom": false
+    },
+    {
+      "name": "battleroyale",
+      "aliases": [],
+      "permission": "mod",
+      "category": "avatarmod",
+      "usage": "!battleroyale [Gold]",
+      "description": "Alle sichtbaren Pokémon kämpfen, bis eines übrig bleibt. Ohne Angabe gibt es 500 Gold.",
+      "custom": false
+    },
+    {
+      "name": "basketball",
+      "aliases": [],
+      "permission": "mod",
+      "category": "avatarmod",
+      "usage": "!basketball 100 20 30",
+      "description": "Startet ein Basketballspiel: Gold als Preis, Punkte zum Sieg, Spieldauer in Minuten.",
+      "custom": false
+    },
+    {
+      "name": "spawn game",
+      "aliases": [],
+      "permission": "mod",
+      "category": "avatarmod",
+      "usage": "!spawn game 50",
+      "description": "Sternefangen: Lässt einen Stern mit 50 Gold fliegen. Wer ihn mit !jump erwischt, bekommt das Gold.",
+      "custom": false
+    },
+    {
+      "name": "mass",
+      "aliases": [],
+      "permission": "mod",
+      "category": "avatarmod",
+      "usage": "!mass dance",
+      "description": "Führt einen Befehl für alle sichtbaren Pokémon gleichzeitig aus.",
+      "custom": false
+    },
+    {
+      "name": "change",
+      "aliases": [],
+      "permission": "mod",
+      "category": "avatarmod",
+      "usage": "!change @name !avatar pikachu",
+      "description": "Führt einen Befehl so aus, als hätte ihn die genannte Person geschrieben.",
+      "custom": false
+    },
+    {
+      "name": "currency add",
+      "aliases": [],
+      "permission": "mod",
+      "category": "avatarmod",
+      "usage": "!currency add @name 100",
+      "description": "Schenkt jemandem Gold. Mit remove statt add wird es abgezogen.",
+      "custom": false
+    },
+    {
+      "name": "freeze",
+      "aliases": [],
+      "permission": "mod",
+      "category": "avatarmod",
+      "usage": "!freeze @name 10",
+      "description": "Friert ein Pokémon für die angegebenen Sekunden ein.",
+      "custom": false
+    },
+    {
+      "name": "scale",
+      "aliases": [],
+      "permission": "mod",
+      "category": "avatarmod",
+      "usage": "!scale @name 2",
+      "description": "Macht ein Pokémon größer oder kleiner.",
+      "custom": false
+    },
+    {
+      "name": "explode",
+      "aliases": [],
+      "permission": "mod",
+      "category": "avatarmod",
+      "usage": "!explode @name",
+      "description": "Lässt ein Pokémon explodieren. Es kommt gleich wieder.",
+      "custom": false
+    },
+    {
+      "name": "firework",
+      "aliases": [],
+      "permission": "mod",
+      "category": "avatarmod",
+      "usage": null,
+      "description": "Zündet ein Feuerwerk im Stream.",
+      "custom": false
+    },
+    {
+      "name": "screensaver",
+      "aliases": [],
+      "permission": "mod",
+      "category": "avatarmod",
+      "usage": "!screensaver 30",
+      "description": "Alle Pokémon fliegen für die angegebenen Sekunden wie ein Bildschirmschoner durchs Bild.",
+      "custom": false
+    },
+    {
+      "name": "blacklist add",
+      "aliases": [],
+      "permission": "mod",
+      "category": "avatarmod",
+      "usage": "!blacklist add @name",
+      "description": "Sperrt jemanden für Avatare und Avatar-Befehle. Mit remove wird die Sperre aufgehoben.",
       "custom": false
     },
     {
@@ -726,7 +801,7 @@
       "permission": "mod",
       "category": "verwaltung",
       "usage": "!setcat !name info",
-      "description": "Ändert die Kategorie eines Commands: links, spass, mitmachen, spotify, zitate, begleiter, rennen, duell, shop, info oder mehr.",
+      "description": "Ändert die Kategorie eines Commands: links, spass, mitmachen, spotify, zitate, avatare, avatarspiele, info oder mehr.",
       "custom": false
     },
     {
