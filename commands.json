@@ -43,7 +43,7 @@
     "avatarmod": {
       "emoji": "🐾",
       "label": "Avatar-Events",
-      "intro": "Große Minispiele und Effekte für alle Pokémon im Stream. Reagiert ein Befehl bei dir nicht, muss Rox dich einmal mit `!mod add @name` in Stream Avatars freischalten."
+      "intro": "Große Minispiele und Effekte für alle Figuren im Stream. Reagiert ein Befehl bei dir nicht, muss Rox dich einmal mit `!mod add @name` in Stream Avatars freischalten."
     },
     "links": {
       "emoji": "💬",
@@ -73,7 +73,7 @@
     "avatare": {
       "emoji": "🐾",
       "label": "Avatare",
-      "intro": "Sobald du im Chat schreibst, läuft ein Pokémon mit deinem Namen unten durch den Stream. Mit `!avatar pikachu` suchst du dir eins aus (englische Namen), mit `!random` würfelst du. Die Befehle sind auf Englisch, weil das Programm Stream Avatars sie so kennt."
+      "intro": "Sobald du im Chat schreibst, läuft eine Figur aus „Avatar – Herr der Elemente“ mit deinem Namen unten durch den Stream. Mit `!avatar zuko` suchst du dir eine aus, mit `!random` würfelst du. Die Befehle sind auf Englisch, weil das Programm Stream Avatars sie so kennt."
     },
     "avatarspiele": {
       "emoji": "🎰",
@@ -128,8 +128,8 @@
       "aliases": [],
       "permission": "everyone",
       "category": "avatare",
-      "usage": "!avatar pikachu",
-      "description": "Wechselt dein Pokémon. Es gelten die englischen Namen, zum Beispiel pikachu, gengar oder eevee.",
+      "usage": "!avatar zuko",
+      "description": "Wechselt deine Figur aus „Avatar – Herr der Elemente“: katara, sokka, toph, zuko, azula, iroh, mai, tylee, momo oder cabbageman.",
       "custom": false
     },
     {
@@ -138,25 +138,7 @@
       "permission": "everyone",
       "category": "avatare",
       "usage": null,
-      "description": "Gibt dir ein zufälliges Pokémon mit zufälliger Farbe.",
-      "custom": false
-    },
-    {
-      "name": "color",
-      "aliases": [],
-      "permission": "everyone",
-      "category": "avatare",
-      "usage": "!color shiny",
-      "description": "Wechselt die Farbvariante deines Pokémon, zum Beispiel shiny.",
-      "custom": false
-    },
-    {
-      "name": "gear",
-      "aliases": [],
-      "permission": "everyone",
-      "category": "avatare",
-      "usage": null,
-      "description": "Zeigt, was dein Pokémon tragen kann, zum Beispiel die verschiedenen Pokébälle.",
+      "description": "Gibt dir eine zufällige Figur.",
       "custom": false
     },
     {
@@ -165,7 +147,7 @@
       "permission": "everyone",
       "category": "avatare",
       "usage": "!show [@name]",
-      "description": "Zeigt, welches Pokémon, welche Farbe und welche Ausrüstung du (oder jemand anderes) gerade nutzt.",
+      "description": "Zeigt, welche Figur du (oder jemand anderes) gerade nutzt.",
       "custom": false
     },
     {
@@ -174,7 +156,7 @@
       "permission": "everyone",
       "category": "avatare",
       "usage": null,
-      "description": "Versteckt dein Pokémon. Noch einmal schreiben, und es ist wieder da.",
+      "description": "Versteckt deine Figur. Noch einmal schreiben, und sie ist wieder da.",
       "custom": false
     },
     {
@@ -183,7 +165,7 @@
       "permission": "everyone",
       "category": "avatare",
       "usage": null,
-      "description": "Dein Pokémon springt. Damit fängst du auch die Sterne beim Sternefangen.",
+      "description": "Deine Figur springt. Damit fängst du auch die Sterne beim Sternefangen.",
       "custom": false
     },
     {
@@ -192,7 +174,7 @@
       "permission": "everyone",
       "category": "avatare",
       "usage": null,
-      "description": "Dein Pokémon tanzt.",
+      "description": "Deine Figur tanzt.",
       "custom": false
     },
     {
@@ -201,7 +183,7 @@
       "permission": "everyone",
       "category": "avatare",
       "usage": null,
-      "description": "Dein Pokémon setzt sich hin.",
+      "description": "Deine Figur setzt sich hin.",
       "custom": false
     },
     {
@@ -210,7 +192,7 @@
       "permission": "everyone",
       "category": "avatare",
       "usage": null,
-      "description": "Dein Pokémon steht wieder auf.",
+      "description": "Deine Figur steht wieder auf.",
       "custom": false
     },
     {
@@ -219,7 +201,7 @@
       "permission": "everyone",
       "category": "avatare",
       "usage": "!attack @name",
-      "description": "Dein Pokémon greift das Pokémon von jemand anderem an.",
+      "description": "Deine Figur greift die Figur von jemand anderem an.",
       "custom": false
     },
     {
@@ -228,7 +210,7 @@
       "permission": "everyone",
       "category": "avatare",
       "usage": "!climb @name",
-      "description": "Dein Pokémon klettert auf ein anderes. Mehrere hintereinander bauen einen Turm.",
+      "description": "Deine Figur klettert auf eine andere. Mehrere hintereinander bauen einen Turm.",
       "custom": false
     },
     {
@@ -237,7 +219,7 @@
       "permission": "everyone",
       "category": "avatare",
       "usage": "!sling 100 90",
-      "description": "Schleudert dein Pokémon weg: erst die Kraft (bis 100), dann der Winkel (90 = senkrecht nach oben).",
+      "description": "Schleudert deine Figur weg: erst die Kraft (bis 100), dann der Winkel (90 = senkrecht nach oben).",
       "custom": false
     },
     {
@@ -255,7 +237,7 @@
       "permission": "everyone",
       "category": "avatare",
       "usage": null,
-      "description": "Dein Pokémon lässt eine Wolke ab.",
+      "description": "Deine Figur lässt eine Wolke ab.",
       "custom": false
     },
     {
@@ -318,7 +300,7 @@
       "permission": "everyone",
       "category": "avatarspiele",
       "usage": null,
-      "description": "Zeigt, was es im Avatar-Shop für Gold gibt. Gekauft wird mit !buy, zum Beispiel !buy avatar pikachu.",
+      "description": "Zeigt, was es im Avatar-Shop für Gold gibt. Gekauft wird mit !buy.",
       "custom": false
     },
     {
@@ -363,7 +345,7 @@
       "permission": "mod",
       "category": "avatarmod",
       "usage": "!battleroyale [Gold]",
-      "description": "Alle sichtbaren Pokémon kämpfen, bis eines übrig bleibt. Ohne Angabe gibt es 500 Gold.",
+      "description": "Alle sichtbaren Figuren kämpfen, bis eine übrig bleibt. Ohne Angabe gibt es 500 Gold.",
       "custom": false
     },
     {
@@ -390,7 +372,7 @@
       "permission": "mod",
       "category": "avatarmod",
       "usage": "!mass dance",
-      "description": "Führt einen Befehl für alle sichtbaren Pokémon gleichzeitig aus.",
+      "description": "Führt einen Befehl für alle sichtbaren Figuren gleichzeitig aus.",
       "custom": false
     },
     {
@@ -398,7 +380,7 @@
       "aliases": [],
       "permission": "mod",
       "category": "avatarmod",
-      "usage": "!change @name !avatar pikachu",
+      "usage": "!change @name !avatar zuko",
       "description": "Führt einen Befehl so aus, als hätte ihn die genannte Person geschrieben.",
       "custom": false
     },
@@ -417,7 +399,7 @@
       "permission": "mod",
       "category": "avatarmod",
       "usage": "!freeze @name 10",
-      "description": "Friert ein Pokémon für die angegebenen Sekunden ein.",
+      "description": "Friert eine Figur für die angegebenen Sekunden ein.",
       "custom": false
     },
     {
@@ -426,7 +408,7 @@
       "permission": "mod",
       "category": "avatarmod",
       "usage": "!scale @name 2",
-      "description": "Macht ein Pokémon größer oder kleiner.",
+      "description": "Macht eine Figur größer oder kleiner.",
       "custom": false
     },
     {
@@ -435,7 +417,7 @@
       "permission": "mod",
       "category": "avatarmod",
       "usage": "!explode @name",
-      "description": "Lässt ein Pokémon explodieren. Es kommt gleich wieder.",
+      "description": "Lässt eine Figur explodieren. Sie kommt gleich wieder.",
       "custom": false
     },
     {
@@ -453,7 +435,7 @@
       "permission": "mod",
       "category": "avatarmod",
       "usage": "!screensaver 30",
-      "description": "Alle Pokémon fliegen für die angegebenen Sekunden wie ein Bildschirmschoner durchs Bild.",
+      "description": "Alle Figuren fliegen für die angegebenen Sekunden wie ein Bildschirmschoner durchs Bild.",
       "custom": false
     },
     {
